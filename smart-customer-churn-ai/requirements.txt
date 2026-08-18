@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+joblib
+pytest
+fastapi
+uvicorn
+python-dotenv
+xgboost
+imbalanced-learn
