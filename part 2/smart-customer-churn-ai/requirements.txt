@@ -1,0 +1,27 @@
+# Core data science
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Experimentation
+jupyter
+
+# Model persistence
+joblib
+
+# Testing
+pytest
+
+# API (Phase 6)
+fastapi
+uvicorn
+
+# Configuration
+python-dotenv
